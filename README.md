@@ -1,6 +1,8 @@
 # Sum up 3 December's world news in one image
 
 [![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/TomSawyer-rgb/news-image-dec3/rank.svg)](https://make.fun/bounty/news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/TomSawyer-rgb/news-image-dec3/reward.svg)](https://make.fun/bounty/news-image-20261203)
 
 A newspaper front page summing up Thursday 3 December 2026 in one image,
 built by an AI agent for make.fun's "Sum up 3 December's world news in one
